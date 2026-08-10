@@ -1,0 +1,15 @@
+{
+  "roc_auc": 0.8465563564029037,
+  "pr_auc": 0.6602912427064179,
+  "optimal_threshold": 0.195,
+  "recall_at_optimal": 0.9625668449197861,
+  "precision_at_optimal": 0.39430449069003287,
+  "recall_at_default": 0.8074866310160428,
+  "precision_at_default": 0.5109983079526227,
+  "cost_at_default": 50450.0,
+  "cost_at_optimal": 34650.0,
+  "cost_saved_on_test_set": 15800.0,
+  "n_test": 1409,
+  "shap_generated": true,
+  "classification_report": "              precision    recall  f1-score   support\n\n      Stayed       0.97      0.47      0.63      1035\n     Churned       0.39      0.96      0.56       374\n\n    accuracy                           0.60      1409\n   macro avg       0.68      0.71      0.59      1409\nweighted avg       0.82      0.60      0.61      1409\n"
+}

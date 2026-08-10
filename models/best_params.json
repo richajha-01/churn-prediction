@@ -1,0 +1,27 @@
+{
+  "logistic_regression": {
+    "C": 0.14445251022763064,
+    "penalty": "l1"
+  },
+  "xgboost": {
+    "colsample_bytree": 0.5687604720729966,
+    "gamma": 0.17053317552512925,
+    "learning_rate": 0.014048580838867042,
+    "max_depth": 3,
+    "min_child_weight": 3,
+    "n_estimators": 462,
+    "reg_alpha": 0.1508784217845307,
+    "reg_lambda": 10.19081682210583,
+    "subsample": 0.822080324639785
+  },
+  "lightgbm": {
+    "colsample_bytree": 0.7469468575917173,
+    "learning_rate": 0.017086523514915443,
+    "min_child_samples": 17,
+    "n_estimators": 334,
+    "num_leaves": 10,
+    "reg_alpha": 0.1481835118370438,
+    "reg_lambda": 4.068501500161552,
+    "subsample": 0.637469907131237
+  }
+}
